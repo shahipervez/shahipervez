@@ -148,9 +148,26 @@
   </tr>
 </table>
 
+<h3 align="center">🏅 Honors & Recognition</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/certs/robi-recognition-q1-2026.jpg"><img src="./assets/certs/robi-recognition-q1-2026.jpg" width="75%" alt="Robi Axiata Certificate of Recognition and trophy, Q1 2026"/></a>
+      <br/><img src="https://img.shields.io/badge/Robi_Axiata-Recognition_Q1_2026-E4002B?style=flat-square"/>
+      <br/><sub><b>Certificate of Recognition & Trophy — Robi Axiata PLC</b><br/>“Obsession for Customers” · Sales Apprentice Program · Q1 2026</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/certs/microsoft-student-ambassador.jpg"><img src="./assets/certs/microsoft-student-ambassador.jpg" width="100%" alt="Microsoft Learn Student Ambassadors 2024"/></a>
+      <br/><img src="https://img.shields.io/badge/Microsoft-Learn_Student_Ambassador-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
+      <br/><sub><b>Microsoft Learn Student Ambassador</b><br/>Microsoft · 2024</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Grameenphone_Academy-Prompt_Engineering_Excellence-00A0E3?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Microsoft-Learn_Student_Ambassador-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
+  <a href="https://shahipervez.github.io/myPortfoliSite/"><img src="https://img.shields.io/badge/🌐_Portfolio-shahipervez.github.io-FF2D3F?style=flat-square"/></a>
 </p>
 
 <!-- ============================== TROPHIES + SNAKE ============================== -->
