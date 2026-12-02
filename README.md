@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Hey, I'm Pulok"/>
+  <img src="./assets/header.svg" width="100%" alt="Shahi Pervez Pulok"/>
 </p>
 
 <p align="center">
@@ -23,13 +23,9 @@
   <a href="mailto:shahipervezpulok@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
-<!-- ============================== 3D SKYLINE ============================== -->
+<!-- ============================== TERMINAL ============================== -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg"/>
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="65%"/>
-  </picture>
+  <img src="./assets/terminal.svg" width="80%" alt="pulok@dhaka: python train.py"/>
 </p>
 
 <!-- ============================== DASHBOARD ============================== -->
