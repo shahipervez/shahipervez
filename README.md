@@ -1,6 +1,6 @@
 <!-- ============================== HEADER ============================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1a1b27,100:0d1117&height=200&section=header&text=Hey%20%F0%9F%91%8B%2C%20I'm%20Pulok&fontSize=52&fontColor=70a5fd&animation=twinkling&fontAlignY=42&desc=Machine%20Learning%20Engineer%20%E2%80%A2%20NLP%20%26%20Medical%20Imaging%20Researcher&descAlignY=66&descSize=16&stroke=38bdae&strokeWidth=1" width="100%"/>
+  <img src="./assets/header.svg" width="100%" alt="Hey, I'm Pulok"/>
 </p>
 
 <p align="center">
@@ -147,5 +147,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:38bdae&height=110&section=footer" width="100%"/>
+  <img src="./assets/footer.svg" width="100%" alt="footer"/>
 </p>

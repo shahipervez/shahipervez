@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#1a1b27"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#70a5fd">
+        <animate attributeName="stop-color" values="#70a5fd;#38bdae;#bf91f3;#70a5fd" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#38bdae">
+        <animate attributeName="stop-color" values="#38bdae;#bf91f3;#70a5fd;#38bdae" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#bf91f3">
+        <animate attributeName="stop-color" values="#bf91f3;#70a5fd;#38bdae;#bf91f3" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="280" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+
+    <!-- grid lines -->
+    <g stroke="#70a5fd" stroke-opacity="0.06" stroke-width="1">
+      <path d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200"/>
+      <path d="M100 0V280M200 0V280M300 0V280M400 0V280M500 0V280M600 0V280M700 0V280M800 0V280M900 0V280M1000 0V280M1100 0V280"/>
+    </g>
+
+    <!-- twinkling stars -->
+    <g fill="#ffffff">
+      <circle cx="80"   cy="40"  r="1.6"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="210"  cy="95"  r="1.2"><animate attributeName="opacity" values="1;0.1;1" dur="3.1s" repeatCount="indefinite"/></circle>
+      <circle cx="330"  cy="30"  r="1.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="470"  cy="70"  r="1.1"><animate attributeName="opacity" values="1;0.2;1" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="760"  cy="35"  r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="2.9s" repeatCount="indefinite"/></circle>
+      <circle cx="880"  cy="90"  r="1.3"><animate attributeName="opacity" values="1;0.1;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <circle cx="1010" cy="45"  r="1.8"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.3s" repeatCount="indefinite"/></circle>
+      <circle cx="1130" cy="100" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="2.7s" repeatCount="indefinite"/></circle>
+      <circle cx="140"  cy="150" r="1.0"><animate attributeName="opacity" values="0.1;0.9;0.1" dur="3.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1080" cy="160" r="1.0"><animate attributeName="opacity" values="0.9;0.1;0.9" dur="3.4s" repeatCount="indefinite"/></circle>
+    </g>
+
+    <!-- floating orbs -->
+    <circle cx="150" cy="200" r="70" fill="#38bdae" opacity="0.07">
+      <animate attributeName="cy" values="200;180;200" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1060" cy="70" r="90" fill="#bf91f3" opacity="0.07">
+      <animate attributeName="cy" values="70;95;70" dur="8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- title -->
+    <text x="575" y="118" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="58" font-weight="800" fill="url(#title)" filter="url(#glow)" letter-spacing="1">Hey, I'm Pulok</text>
+    <text x="840" y="112" font-size="46" text-anchor="middle">👋
+      <animateTransform attributeName="transform" type="rotate" values="0 840 100;18 840 100;-8 840 100;18 840 100;0 840 100;0 840 100" dur="2.4s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="600" y="160" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="20" fill="#a9b1d6" letter-spacing="3">MACHINE LEARNING ENGINEER  •  NLP &amp; MEDICAL IMAGING RESEARCHER</text>
+
+    <!-- underline sweep -->
+    <rect x="450" y="176" width="300" height="3" rx="1.5" fill="url(#title)">
+      <animate attributeName="width" values="0;300;300" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="600;450;450" keyTimes="0;0.5;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- waves -->
+    <path fill="url(#wave2)" d="M0 235 C200 205 400 265 600 235 C800 205 1000 265 1200 235 V280 H0 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0 235 C200 205 400 265 600 235 C800 205 1000 265 1200 235 V280 H0 Z;
+                M0 235 C200 265 400 205 600 235 C800 265 1000 205 1200 235 V280 H0 Z;
+                M0 235 C200 205 400 265 600 235 C800 205 1000 265 1200 235 V280 H0 Z"/>
+    </path>
+    <path fill="url(#wave1)" d="M0 250 C250 230 450 275 700 250 C900 230 1050 270 1200 250 V280 H0 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0 250 C250 230 450 275 700 250 C900 230 1050 270 1200 250 V280 H0 Z;
+                M0 250 C250 272 450 228 700 250 C900 270 1050 232 1200 250 V280 H0 Z;
+                M0 250 C250 230 450 275 700 250 C900 230 1050 270 1200 250 V280 H0 Z"/>
+    </path>
+  </g>
+</svg>

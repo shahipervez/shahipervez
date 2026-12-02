@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+  <defs>
+    <linearGradient id="f1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#70a5fd" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="f2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#f2)" d="M0 50 C200 20 400 80 600 50 C800 20 1000 80 1200 50 V120 H0 Z">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 50 C200 20 400 80 600 50 C800 20 1000 80 1200 50 V120 H0 Z;
+              M0 50 C200 80 400 20 600 50 C800 80 1000 20 1200 50 V120 H0 Z;
+              M0 50 C200 20 400 80 600 50 C800 20 1000 80 1200 50 V120 H0 Z"/>
+  </path>
+  <path fill="url(#f1)" d="M0 70 C250 45 450 95 700 70 C900 45 1050 95 1200 70 V120 H0 Z">
+    <animate attributeName="d" dur="6s" repeatCount="indefinite"
+      values="M0 70 C250 45 450 95 700 70 C900 45 1050 95 1200 70 V120 H0 Z;
+              M0 70 C250 95 450 45 700 70 C900 95 1050 45 1200 70 V120 H0 Z;
+              M0 70 C250 45 450 95 700 70 C900 45 1050 95 1200 70 V120 H0 Z"/>
+  </path>
+  <text x="600" y="105" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="15" fill="#e6edf3" letter-spacing="2">THANKS FOR VISITING  •  LET'S BUILD SOMETHING GREAT</text>
+</svg>
