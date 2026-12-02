@@ -28,7 +28,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)"  srcset="./profile-3d-contrib/profile-night-rainbow.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg"/>
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="100%"/>
+    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="65%"/>
   </picture>
 </p>
 
@@ -125,11 +125,36 @@
 <!-- ============================== CERTS ============================== -->
 <h2 align="center">🎖️ Certifications</h2>
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/certs/aws-mle-associate.png"><img src="./assets/certs/aws-mle-associate.png" width="100%" alt="AWS Certified Machine Learning Engineer – Associate"/></a>
+      <br/><img src="https://img.shields.io/badge/AWS-ML_Engineer_Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
+      <br/><sub><b>AWS Certified Machine Learning Engineer – Associate</b><br/>Aug 2025 · Score 772 / 1000</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/certs/databricks-genai.png"><img src="./assets/certs/databricks-genai.png" width="100%" alt="Databricks Certified Generative AI Engineer Associate"/></a>
+      <br/><img src="https://img.shields.io/badge/Databricks-GenAI_Engineer_Associate-FF3621?style=flat-square&logo=databricks&logoColor=white"/>
+      <br/><sub><b>Databricks Certified Generative AI Engineer Associate</b><br/>Dec 2025 – Dec 2027</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="./assets/certs/nvidia-genai-llm.png"><img src="./assets/certs/nvidia-genai-llm.png" width="100%" alt="NVIDIA Certified Associate: Generative AI LLMs"/></a>
+      <br/><img src="https://img.shields.io/badge/NVIDIA-GenAI_LLMs_Associate-76B900?style=flat-square&logo=nvidia&logoColor=white"/>
+      <br/><sub><b>NVIDIA Certified Associate — Generative AI LLMs</b><br/>Jan 2025 – Jan 2027</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="./assets/certs/google-cloud-pmle.png"><img src="./assets/certs/google-cloud-pmle.png" width="100%" alt="Google Cloud Professional Machine Learning Engineer"/></a>
+      <br/><img src="https://img.shields.io/badge/Google_Cloud-Professional_ML_Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+      <br/><sub><b>Google Cloud Certified — Professional ML Engineer</b><br/>Nov 2020 – Nov 2022</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-ML_Engineer_Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Databricks-GenAI_Engineer-FF3621?style=for-the-badge&logo=databricks&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NVIDIA-GenAI_LLMs-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Grameenphone-Prompt_Engineering-00A0E3?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Grameenphone_Academy-Prompt_Engineering_Excellence-00A0E3?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Microsoft-Learn_Student_Ambassador-0078D4?style=flat-square&logo=microsoft&logoColor=white"/>
 </p>
 
 <!-- ============================== TROPHIES + SNAKE ============================== -->
