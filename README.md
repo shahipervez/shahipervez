@@ -84,7 +84,7 @@
 - 💼 **Software Engineer** @ WOLT
 - 🎓 B.Sc. CSE — **IUBAT** (CGPA 3.52)
 - 🔬 **5 peer-reviewed papers** (IEEE QPAIN, PECCII)
-- 🏆 **2nd**, Microsoft AI Fest Bangladesh 2025
+- 🏆 **2nd Runner-Up**, Microsoft AI Skill Fest 2025
 - 🌱 Exploring **Graph NNs, Mamba, Agentic AI**
 - 💬 Ask me about **Bangla NLP, RAG, medical CV**
 
